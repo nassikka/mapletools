@@ -1,0 +1,12 @@
+pillow
+numpy
+# Windows built-in OCR (Windows.Media.Ocr) bindings
+winrt-runtime; sys_platform == "win32"
+winrt-Windows.Foundation; sys_platform == "win32"
+winrt-Windows.Foundation.Collections; sys_platform == "win32"
+winrt-Windows.Globalization; sys_platform == "win32"
+winrt-Windows.Graphics.Imaging; sys_platform == "win32"
+winrt-Windows.Media.Ocr; sys_platform == "win32"
+winrt-Windows.Storage.Streams; sys_platform == "win32"
+# X11 window capture on Linux
+python-xlib; sys_platform == "linux"
